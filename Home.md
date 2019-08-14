@@ -9,3 +9,10 @@ The Mission Maker Framework (MMFW) is an addon meant to facilitate mission build
 * Uniformity; having missions use the same system scripts provides a familiar experience for the players and mission makers 
 * Ease of use for mission creation; the MMFW is designed to require very little knowledge about the ArmA scripting language. 
 
+### Requirements to use the MMFW
+
+* CBA
+* ACE 3
+* MMFW addon loaded on both the server and clients
+(optional components require specific mods, ie ACRE 2 for the MMFW Acre component)
+
