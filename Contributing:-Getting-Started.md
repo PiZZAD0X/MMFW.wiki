@@ -12,4 +12,4 @@ The MMFW is set up with a .JSON file for building in Hemtt, which you can utiliz
 
 ### Scripting Standards
 
-Please refer to [ACE 3 Coding Guidelines](https://ace3mod.com/wiki/development/coding-guidelines.html)
+Please refer to [ACE 3 Coding Guidelines](https://ace3.acemod.org/wiki/development/coding-guidelines.html)
